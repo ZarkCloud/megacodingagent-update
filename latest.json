@@ -1,9 +1,8 @@
 {
-  "latestVersion": "4.13.0",
-  "minSupportedVersion": "1.0.0",
-  "validEndDate": "2036-12-31",
+  "latestVersion": "4.14.0",
+  "validEndDate": "2050-12-31",
   "downloadUrl": "https://qr.dingtalk.com/page/yunpan?route=previewDentry&spaceId=21736055032&fileId=223191338697&type=folder",
-  "releaseNotes": "一些bug修复。需登录钉钉，复制链接，会自动弹出新版本下载页面",
+  "releaseNotes": "软件更新。下载安装包可以到飞连的软件库下载",
   "forceUpdate": false,
   "aiToolPersonalizationUpdateEnabled": false,
   "aiToolPersonalizationDownloadUrl": "https://raw.githubusercontent.com/ZarkCloud/megacodingagent-update/refs/heads/main/AiToolPersonalization.json",
