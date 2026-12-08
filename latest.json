@@ -5,7 +5,7 @@
   "downloadUrl": "https://qr.dingtalk.com/page/yunpan?route=previewDentry&spaceId=21736055032&fileId=223191338697&type=folder",
   "releaseNotes": "一些bug修复。需登录钉钉，复制链接，会自动弹出新版本下载页面",
   "forceUpdate": false,
-  "aiToolPersonalizationUpdateEnabled": ture,
+  "aiToolPersonalizationUpdateEnabled": false,
   "aiToolPersonalizationDownloadUrl": "https://raw.githubusercontent.com/ZarkCloud/megacodingagent-update/refs/heads/main/AiToolPersonalization.json",
   "serviceEnabled": false,
   "blockMessage": "哈哈，我关闭了，不让你用。",
